@@ -1,10 +1,46 @@
-/database about emotions in kaggle
-import kagglehub
+Emotion-Recognition/
+│
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_data_preprocessing.ipynb
+│   ├── 03_feature_extraction.ipynb
+│   ├── 04_model_training.ipynb
+│   └── 05_model_evaluation.ipynb
+│
+├── src/
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   ├── feature_extraction.py
+│   ├── models.py
+│   ├── train.py
+│   └── evaluate.py
+│
+├── models/
+│   └── best_model.keras
+│
+├── results/
+│   ├── figures/
+│   ├── confusion_matrix/
+│   └── metrics/
 
-# Download latest version
-path = kagglehub.dataset_download("praveengovi/emotions-dataset-for-nlp")
+# 1. Import Libraries
+# 2. Load Dataset
+# 3. Exploratory Data Analysis
+# 4. Data Preprocessing
+# 5. Feature Extraction
+# 6. Train / Test Split
+# 7. Build Model
+# 8. Train Model
+# 9. Evaluate Model
+# 10. Results
 
-print("Path to dataset files:", path)
 im feeling rather rotten so im not very ambitious right now;sadness
 im updating my blog because i feel shitty;sadness
 i never make her separate from me because i don t ever want her to feel like i m ashamed with her;sadness
@@ -990,3 +1026,12 @@ i also feel lethargic and again;sadness
 im feeling somewhat nostalgic about the game just from the fact that its star wars;love
 i don t feel like i should be punished to carry this burden even though i have been for four years now;sadness
 i was feeling like i said humour gets me through 
+
+
+
+
+
+
+│
+└── config/
+    └── config.yaml
