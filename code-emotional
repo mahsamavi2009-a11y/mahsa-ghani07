@@ -1,0 +1,181 @@
+Emotion-Recognition-NLP/
+│
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   ├── raw/
+│   │   ├── train.txt
+│   │   ├── val.txt
+│   │   └── test.txt
+│   │
+│   └── processed/
+│       ├── train.csv
+│       ├── val.csv
+│       └── test.csv
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_text_preprocessing.ipynb
+│   ├── 03_feature_extraction.ipynb
+│   ├── 04_model_training.ipynb
+│   └── 05_model_evaluation.ipynb
+│
+├── src/
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   ├── feature_extraction.py
+│   ├── models.py
+│   ├── train.py
+│   └── evaluate.py
+│
+├── models/
+│   └── best_model.keras
+│
+├── results/
+│   ├── figures/
+│   ├── confusion_matrix/
+│   └── metrics/
+│
+└── config/
+
+01-Data Exploration
+
+- تعداد نمونه‌ها
+- تعداد کلاس‌ها
+- نمونه‌ای از متن‌ها
+- طول متن‌ها
+- missing values
+- توزیع احساسات
+
+
+Joy       █████████████████
+Sadness   ███████████████
+Anger     ███████
+Fear      ██████
+Love      ████
+Surprise  ██
+
+02-Text Preprocessing
+
+text = text.lower()
+
+
+Remove unnecessary characters
+Normalize text
+Tokenization
+Padding
+    └── config.yaml
+
+03-Feature Extraction
+
+TF-IDF
+   ↓
+Machine Learning
+
+Tokenizer
+   ↓
+Word Embedding
+   ↓
+LSTM / BiLSTM
+
+    Tokenizer
+   ↓
+Embedding
+   ↓
+BiLSTM
+   ↓
+Attention
+   ↓
+Emotion
+
+
+
+04-Model Training
+Baseline
+   ├── Logistic Regression
+   ├── Naive Bayes
+   └── Linear SVM
+
+Deep Learning
+   ├── LSTM
+   └── BiLSTM
+
+05-Evaluation
+Accuracy
+Precision
+Recall
+F1-score
+Confusion Matrix
+
+
+
+# 🎭 Emotion Recognition from Text using NLP
+
+## 📌 Overview
+
+This project focuses on recognizing human emotions
+from textual data using Natural Language Processing
+and Machine Learning / Deep Learning techniques.
+
+## 🎯 Objective
+
+The main objective is to classify a given text into
+one of six emotion categories:
+
+- Sadness
+- Joy
+- Love
+- Anger
+- Fear
+- Surprise
+
+## 📊 Dataset
+
+The project uses the Emotions Dataset for NLP
+available on Kaggle.
+
+The dataset contains:
+- 16,000 training samples
+- 2,000 validation samples
+- 2,000 test samples
+- 6 emotion classes
+
+## 🔄 Project Pipeline
+
+1. Data Loading
+2. Exploratory Data Analysis
+3. Text Preprocessing
+4. Feature Extraction
+5. Model Training
+6. Model Evaluation
+7. Model Comparison
+
+## 🧠 Models
+
+- Logistic Regression
+- Naive Bayes
+- Linear SVM
+- LSTM
+- BiLSTM
+
+## 📈 Evaluation
+
+Models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+## 🛠️ Technologies
+
+Python  
+Pandas  
+NumPy  
+Scikit-learn  
+TensorFlow / Keras  
+Matplotlib  
+Seaborn
+
